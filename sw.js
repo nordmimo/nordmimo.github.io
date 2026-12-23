@@ -1,6 +1,6 @@
 // Nord Mimó · service worker mínim: guarda la pantalla d'inici perquè obri ràpid
 // i funcioni sense connexió. Els mòduls (Apps Script) sempre van per xarxa.
-const C = 'nord-mimo-v2';
+const C = 'nord-mimo-v3';
 const FITXERS = ['./', 'index.html', 'manifest.json', 'favicon.png', 'icona-180.png', 'icona-192.png', 'icona-512.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(C).then(c => c.addAll(FITXERS))); self.skipWaiting(); });
 self.addEventListener('activate', e => {
